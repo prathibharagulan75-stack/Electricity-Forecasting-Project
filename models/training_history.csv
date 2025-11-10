@@ -1,0 +1,16 @@
+Model ID,Dataset,RMSE,MAPE,Training Date,Model Filename
+1,Main_Grid_Data (4343 records),21.09,4.63,2025-11-04 22:39,trained_model_1.pkl
+2,Main_Grid_Data (4343 records),21.09,4.63,2025-11-04 22:54,trained_model_2.pkl
+3,Main_Grid_Data (4343 records),21.09,4.63,2025-11-04 23:31,trained_model_3.pkl
+4,Main_Grid_Data (4343 records),21.09,4.63,2025-11-04 23:34,trained_model_4.pkl
+5,Main_Grid_Data (4343 records),21.09,4.63,2025-11-04 23:34,trained_model_5.pkl
+6,Uploaded Data,50.89,17.45,2025-11-05 00:02,model_6.pkl
+7,My_Dataset,20.92,4.57,2025-11-05 00:23,model_7.pkl
+8,electricity_sample_data,50.89,17.45,2025-11-05 00:24,model_8.pkl
+9,My_Dataset,20.92,4.57,2025-11-05 00:34,model_9.pkl
+10,electricity_sample_data,50.89,17.45,2025-11-05 00:44,model_10.pkl
+11,My_Dataset,50.89,17.45,2025-11-08 22:29,model_11.pkl
+12,My_Dataset,50.89,17.45,2025-11-08 22:29,model_12.pkl
+13,My_Dataset,50.89,17.45,2025-11-09 16:28,model_13.pkl
+14,electricity_sample_data,50.89,17.45,2025-11-09 16:29,model_14.pkl
+15,My_Dataset,50.89,17.45,2025-11-09 16:32,model_15.pkl
